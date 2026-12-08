@@ -1,0 +1,112 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f159364eb4e1457d8ff2650a7f9e46e3, type: 3}
+  m_Name: Level13
+  m_EditorClassIdentifier: Assembly-CSharp::LevelData
+  levelNumber: 13
+  scenePath: Assets/Scenes/SampleScene.unity
+  width: 5
+  height: 5
+  frameSize: 4.5
+  durationSeconds: 110
+  cellPrefab: {fileID: 2678181923075096711, guid: be3faf88bff8db949ba38b3341ea8ce2, type: 3}
+  pathPrefabs:
+  - {fileID: 4315604473605227646, guid: dc5fc46d522113b43ac9359113b60d27, type: 3}
+  - {fileID: 8479652926473508588, guid: 5ee82b25f69177442ba39c4a1036d346, type: 3}
+  - {fileID: 4576446615668616758, guid: 51d6dbd3f91013d4ea43ba9def68d41c, type: 3}
+  - {fileID: 4556152769691581578, guid: 795cd2f4546d5264c98585d060ebc3a4, type: 3}
+  - {fileID: 8553924282486770779, guid: f1aece30fcb9dcd40a7a4e91c9a52027, type: 3}
+  - {fileID: 3168807246579936737, guid: 17bd29e8bf32fd743a952346a7c96b09, type: 3}
+  - {fileID: 4137226509222764395, guid: 54ab30a925f0c1c41bce8060425465ac, type: 3}
+  - {fileID: 1127645552903203008, guid: 4151802610cb46443a107706c89bf01b, type: 3}
+  - {fileID: 5362255164038489807, guid: 5c83a67417a9b1e4f8622d98a1ec5df9, type: 3}
+  - {fileID: 2578194915834092781, guid: 7a1811a5f8b4b2a43b2f3207e76498f7, type: 3}
+  - {fileID: 7425706989581410026, guid: 61ecc5b03e7d3754589a3aa6ea6e1e1d, type: 3}
+  useFixedHands: 1
+  totalBlocks: 21
+  hands:
+  - cards:
+    - pathPrefab: {fileID: 4137226509222764395, guid: 54ab30a925f0c1c41bce8060425465ac, type: 3}
+      secretType: 1
+    - pathPrefab: {fileID: 5362255164038489807, guid: 5c83a67417a9b1e4f8622d98a1ec5df9, type: 3}
+      secretType: 0
+    - pathPrefab: {fileID: 7425706989581410026, guid: 61ecc5b03e7d3754589a3aa6ea6e1e1d, type: 3}
+      secretType: 0
+  - cards:
+    - pathPrefab: {fileID: 5362255164038489807, guid: 5c83a67417a9b1e4f8622d98a1ec5df9, type: 3}
+      secretType: 0
+    - pathPrefab: {fileID: 2578194915834092781, guid: 7a1811a5f8b4b2a43b2f3207e76498f7, type: 3}
+      secretType: 0
+    - pathPrefab: {fileID: 1127645552903203008, guid: 4151802610cb46443a107706c89bf01b, type: 3}
+      secretType: 1
+  - cards:
+    - pathPrefab: {fileID: 5362255164038489807, guid: 5c83a67417a9b1e4f8622d98a1ec5df9, type: 3}
+      secretType: 0
+    - pathPrefab: {fileID: 3168807246579936737, guid: 17bd29e8bf32fd743a952346a7c96b09, type: 3}
+      secretType: 0
+    - pathPrefab: {fileID: 7425706989581410026, guid: 61ecc5b03e7d3754589a3aa6ea6e1e1d, type: 3}
+      secretType: 0
+  - cards:
+    - pathPrefab: {fileID: 5362255164038489807, guid: 5c83a67417a9b1e4f8622d98a1ec5df9, type: 3}
+      secretType: 0
+    - pathPrefab: {fileID: 1127645552903203008, guid: 4151802610cb46443a107706c89bf01b, type: 3}
+      secretType: 1
+    - pathPrefab: {fileID: 2578194915834092781, guid: 7a1811a5f8b4b2a43b2f3207e76498f7, type: 3}
+      secretType: 0
+  - cards:
+    - pathPrefab: {fileID: 7425706989581410026, guid: 61ecc5b03e7d3754589a3aa6ea6e1e1d, type: 3}
+      secretType: 1
+    - pathPrefab: {fileID: 5362255164038489807, guid: 5c83a67417a9b1e4f8622d98a1ec5df9, type: 3}
+      secretType: 0
+    - pathPrefab: {fileID: 3168807246579936737, guid: 17bd29e8bf32fd743a952346a7c96b09, type: 3}
+      secretType: 0
+  - cards:
+    - pathPrefab: {fileID: 4315604473605227646, guid: dc5fc46d522113b43ac9359113b60d27, type: 3}
+      secretType: 0
+    - pathPrefab: {fileID: 2578194915834092781, guid: 7a1811a5f8b4b2a43b2f3207e76498f7, type: 3}
+      secretType: 0
+    - pathPrefab: {fileID: 4556152769691581578, guid: 795cd2f4546d5264c98585d060ebc3a4, type: 3}
+      secretType: 1
+  - cards:
+    - pathPrefab: {fileID: 1127645552903203008, guid: 4151802610cb46443a107706c89bf01b, type: 3}
+      secretType: 1
+    - pathPrefab: {fileID: 4315604473605227646, guid: dc5fc46d522113b43ac9359113b60d27, type: 3}
+      secretType: 0
+    - pathPrefab: {fileID: 4576446615668616758, guid: 51d6dbd3f91013d4ea43ba9def68d41c, type: 3}
+      secretType: 0
+  obstacles:
+  - {x: 2, y: 2}
+  startingBlocks:
+  - prefab: {fileID: 3402784198027060291, guid: 0d95d4d21d2aaf847a5fcd9abf98ffa7, type: 3}
+    position: {x: -1.8, y: 1.8, z: 0}
+    rotation: {x: 0, y: 0, z: 0, w: 1}
+    scale: {x: 1, y: 1, z: 1}
+    placedOnGrid: 1
+    gridPosition: {x: 0, y: 0}
+    isStart: 1
+    isEnd: 0
+    connectUp: 1
+    connectDown: 1
+    connectLeft: 1
+    connectRight: 1
+  - prefab: {fileID: 8627770052650267915, guid: e8c3c80b6bc79ff43a5ede49eae5b91f, type: 3}
+    position: {x: 1.8, y: -0.9, z: 0}
+    rotation: {x: 0, y: 0, z: 0, w: 1}
+    scale: {x: 1, y: 1, z: 1}
+    placedOnGrid: 1
+    gridPosition: {x: 4, y: 3}
+    isStart: 0
+    isEnd: 1
+    connectUp: 1
+    connectDown: 1
+    connectLeft: 1
+    connectRight: 1

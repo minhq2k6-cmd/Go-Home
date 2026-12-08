@@ -1,0 +1,1547 @@
+fileFormatVersion: 2
+guid: 1f57ebb7516f2e545adb12d3bfab147b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5699372268091512183
+    second: DogDirections_0
+  - first:
+      213: 958067812540599541
+    second: DogDirections_1
+  - first:
+      213: -7896031985317240084
+    second: DogDirections_2
+  - first:
+      213: -8843113254653802125
+    second: DogDirections_3
+  - first:
+      213: 4658845836213854892
+    second: DogDirections_4
+  - first:
+      213: 2604695672750587302
+    second: DogDirections_5
+  - first:
+      213: 2705876712863403656
+    second: DogDirections_6
+  - first:
+      213: 665782462641914587
+    second: DogDirections_7
+  - first:
+      213: -5026924614793403807
+    second: DogDirections_8
+  - first:
+      213: -7503106518294677771
+    second: DogDirections_9
+  - first:
+      213: -2552967430590256246
+    second: DogDirections_10
+  - first:
+      213: 6513005863831379404
+    second: DogDirections_11
+  - first:
+      213: 4878195497834880280
+    second: DogDirections_12
+  - first:
+      213: 4913593422904028077
+    second: DogDirections_13
+  - first:
+      213: 7727097723147863187
+    second: DogDirections_14
+  - first:
+      213: 2905956937547318436
+    second: DogDirections_15
+  - first:
+      213: 2157193800195362641
+    second: DogDirections_16
+  - first:
+      213: -9142723220632765711
+    second: DogDirections_17
+  - first:
+      213: 5089093881081460520
+    second: DogDirections_18
+  - first:
+      213: -8380565480172588903
+    second: DogDirections_19
+  - first:
+      213: 8251752410489074454
+    second: DogDirections_20
+  - first:
+      213: -1130231528522029621
+    second: DogDirections_21
+  - first:
+      213: -8254455749775605555
+    second: DogDirections_22
+  - first:
+      213: -8726970860863028550
+    second: DogDirections_23
+  - first:
+      213: -7448946606307342324
+    second: DogDirections_24
+  - first:
+      213: -1284548595919399640
+    second: DogDirections_25
+  - first:
+      213: -8353998279141676011
+    second: DogDirections_26
+  - first:
+      213: 4796034987771607168
+    second: DogDirections_27
+  - first:
+      213: 3610162370586296137
+    second: DogDirections_28
+  - first:
+      213: -1539921877125237576
+    second: DogDirections_29
+  - first:
+      213: -7637041407163836430
+    second: DogDirections_30
+  - first:
+      213: 5106998674262714146
+    second: DogDirections_31
+  - first:
+      213: -2927848003930762241
+    second: DogDirections_32
+  - first:
+      213: -899793923112079729
+    second: DogDirections_33
+  - first:
+      213: 5054870483203266741
+    second: DogDirections_34
+  - first:
+      213: 5751998170877188913
+    second: DogDirections_35
+  - first:
+      213: -2215694191869367451
+    second: DogDirections_36
+  - first:
+      213: -3299386841449262158
+    second: DogDirections_37
+  - first:
+      213: 8814337548182009721
+    second: DogDirections_38
+  - first:
+      213: -3827994537268690488
+    second: DogDirections_39
+  - first:
+      213: 1554157430116145762
+    second: DogDirections_40
+  - first:
+      213: 6211110972301284184
+    second: DogDirections_41
+  - first:
+      213: 4873000023740788924
+    second: DogDirections_42
+  - first:
+      213: -5453820657746873617
+    second: DogDirections_43
+  - first:
+      213: -4555560510993753738
+    second: DogDirections_44
+  - first:
+      213: -3353690775611062684
+    second: DogDirections_45
+  - first:
+      213: 551097933354257353
+    second: DogDirections_46
+  - first:
+      213: -8960139515877744122
+    second: DogDirections_47
+  - first:
+      213: -6242070568275353639
+    second: DogDirections_48
+  - first:
+      213: -1115192182517338729
+    second: DogDirections_49
+  - first:
+      213: 4274128804444757985
+    second: DogDirections_50
+  - first:
+      213: 4504807643077869069
+    second: DogDirections_51
+  - first:
+      213: -7250468286165741788
+    second: DogDirections_52
+  - first:
+      213: 3354176302547816521
+    second: DogDirections_53
+  - first:
+      213: -4260187432764954098
+    second: DogDirections_54
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: DogDirections_0
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 811
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7759e4a91ec381f40800000000000000
+      internalID: 5699372268091512183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DogDirections_1
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 438
+        width: 392
+        height: 429
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fcc735799dbb4d00800000000000000
+      internalID: 958067812540599541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DogDirections_2
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 811
+        width: 32
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce22b0c8eb8ab6290800000000000000
+      internalID: -7896031985317240084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DogDirections_3
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 805
+        width: 19
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 379cfc30953f64580800000000000000
+      internalID: -8843113254653802125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DogDirections_4
+      rect:
+        serializedVersion: 2
+        x: 417
+        y: 211
+        width: 546
+        height: 662
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca2a5daba9b87a040800000000000000
+      internalID: 4658845836213854892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DogDirections_5
+      rect:
+        serializedVersion: 2
+        x: 893
+        y: 808
+        width: 37
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6adbb420aecb52420800000000000000
+      internalID: 2604695672750587302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DogDirections_6
+      rect:
+        serializedVersion: 2
+        x: 997
+        y: 342
+        width: 316
+        height: 529
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88e8934b8843d8520800000000000000
+      internalID: 2705876712863403656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DogDirections_7
+      rect:
+        serializedVersion: 2
+        x: 1296
+        y: 715
+        width: 44
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd2c47f4f955d3900800000000000000
+      internalID: 665782462641914587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DogDirections_8
+      rect:
+        serializedVersion: 2
+        x: 1334
+        y: 420
+        width: 431
+        height: 454
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 162629652b6cc3ab0800000000000000
+      internalID: -5026924614793403807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DogDirections_9
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 727
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f6b021ff5c9fd790800000000000000
+      internalID: -7503106518294677771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DogDirections_10
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 684
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8ba688e5a9029cd0800000000000000
+      internalID: -2552967430590256246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DogDirections_11
+      rect:
+        serializedVersion: 2
+        x: 508
+        y: 678
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccd94b56358d26a50800000000000000
+      internalID: 6513005863831379404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DogDirections_12
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 630
+        width: 26
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81d9b51a5f4d2b340800000000000000
+      internalID: 4878195497834880280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DogDirections_13
+      rect:
+        serializedVersion: 2
+        x: 937
+        y: 634
+        width: 26
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dabe3ee4f27903440800000000000000
+      internalID: 4913593422904028077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DogDirections_14
+      rect:
+        serializedVersion: 2
+        x: 484
+        y: 612
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39445f4707a2c3b60800000000000000
+      internalID: 7727097723147863187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DogDirections_15
+      rect:
+        serializedVersion: 2
+        x: 871
+        y: 555
+        width: 15
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a407133078045820800000000000000
+      internalID: 2905956937547318436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DogDirections_16
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 529
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15fc15cf454efed10800000000000000
+      internalID: 2157193800195362641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DogDirections_17
+      rect:
+        serializedVersion: 2
+        x: 877
+        y: 523
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1faf77acba58e1180800000000000000
+      internalID: -9142723220632765711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DogDirections_18
+      rect:
+        serializedVersion: 2
+        x: 1312
+        y: 522
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8277972fbe710a640800000000000000
+      internalID: 5089093881081460520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DogDirections_19
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 499
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9907961191042bb80800000000000000
+      internalID: -8380565480172588903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DogDirections_20
+      rect:
+        serializedVersion: 2
+        x: 1306
+        y: 505
+        width: 20
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 613bca1091d148270800000000000000
+      internalID: 8251752410489074454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DogDirections_21
+      rect:
+        serializedVersion: 2
+        x: 435
+        y: 485
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc56f7cb96c9050f0800000000000000
+      internalID: -1130231528522029621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DogDirections_22
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 485
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc0c174ca38427d80800000000000000
+      internalID: -8254455749775605555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DogDirections_23
+      rect:
+        serializedVersion: 2
+        x: 1294
+        y: 491
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab203115d3293e680800000000000000
+      internalID: -8726970860863028550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DogDirections_24
+      rect:
+        serializedVersion: 2
+        x: 1524
+        y: 440
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c08033c178600a890800000000000000
+      internalID: -7448946606307342324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DogDirections_25
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 21
+        width: 400
+        height: 409
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8255f7b9bdd5c2ee0800000000000000
+      internalID: -1284548595919399640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DogDirections_26
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 23
+        width: 386
+        height: 414
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51c298593d2a01c80800000000000000
+      internalID: -8353998279141676011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DogDirections_27
+      rect:
+        serializedVersion: 2
+        x: 974
+        y: 15
+        width: 285
+        height: 410
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 088b8703960fe8240800000000000000
+      internalID: 4796034987771607168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DogDirections_28
+      rect:
+        serializedVersion: 2
+        x: 1095
+        y: 420
+        width: 31
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94f37407c8fd91230800000000000000
+      internalID: 3610162370586296137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DogDirections_29
+      rect:
+        serializedVersion: 2
+        x: 1268
+        y: 15
+        width: 473
+        height: 423
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b4f81c263911aae0800000000000000
+      internalID: -1539921877125237576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DogDirections_30
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 378
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f7dc0f8d47c30690800000000000000
+      internalID: -7637041407163836430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DogDirections_31
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 255
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 227e1d77c34bfd640800000000000000
+      internalID: 5106998674262714146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DogDirections_32
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 217
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff3de59b0c13e57d0800000000000000
+      internalID: -2927848003930762241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DogDirections_33
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 209
+        width: 50
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8e69d9b13a4383f0800000000000000
+      internalID: -899793923112079729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DogDirections_34
+      rect:
+        serializedVersion: 2
+        x: 1699
+        y: 227
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b810f03ce1862640800000000000000
+      internalID: 5054870483203266741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DogDirections_35
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 192
+        width: 22
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13bd4db6cd333df40800000000000000
+      internalID: 5751998170877188913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DogDirections_36
+      rect:
+        serializedVersion: 2
+        x: 435
+        y: 162
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56beaba2fd54041e0800000000000000
+      internalID: -2215694191869367451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DogDirections_37
+      rect:
+        serializedVersion: 2
+        x: 443
+        y: 186
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b391da06293632d0800000000000000
+      internalID: -3299386841449262158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DogDirections_38
+      rect:
+        serializedVersion: 2
+        x: 933
+        y: 152
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 977b6c9bc41d25a70800000000000000
+      internalID: 8814337548182009721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DogDirections_39
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 104
+        width: 14
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c1c6fbff3b30eac0800000000000000
+      internalID: -3827994537268690488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DogDirections_40
+      rect:
+        serializedVersion: 2
+        x: 484
+        y: 120
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26a5b1bc2f9719510800000000000000
+      internalID: 1554157430116145762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DogDirections_41
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 101
+        width: 28
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8539c8c758c423650800000000000000
+      internalID: 6211110972301284184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DogDirections_42
+      rect:
+        serializedVersion: 2
+        x: 1274
+        y: 104
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb03a8d04bf50a340800000000000000
+      internalID: 4873000023740788924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DogDirections_43
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 53
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe27f42e1032054b0800000000000000
+      internalID: -5453820657746873617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DogDirections_44
+      rect:
+        serializedVersion: 2
+        x: 405
+        y: 31
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6799b650ad567c0c0800000000000000
+      internalID: -4555560510993753738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DogDirections_45
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 39
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 466c239120c4571d0800000000000000
+      internalID: -3353690775611062684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DogDirections_46
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 69
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cb480a86a4e5a700800000000000000
+      internalID: 551097933354257353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DogDirections_47
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 17
+        width: 20
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 602aa2a459037a380800000000000000
+      internalID: -8960139515877744122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DogDirections_48
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 57
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dfd60bd3e5bf59a0800000000000000
+      internalID: -6242070568275353639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DogDirections_49
+      rect:
+        serializedVersion: 2
+        x: 484
+        y: 38
+        width: 19
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79de2c85e9a0680f0800000000000000
+      internalID: -1115192182517338729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DogDirections_50
+      rect:
+        serializedVersion: 2
+        x: 949
+        y: 47
+        width: 25
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1efd1399081c05b30800000000000000
+      internalID: 4274128804444757985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DogDirections_51
+      rect:
+        serializedVersion: 2
+        x: 1701
+        y: 51
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0efe131faa448e30800000000000000
+      internalID: 4504807643077869069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DogDirections_52
+      rect:
+        serializedVersion: 2
+        x: 1707
+        y: 71
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42f0bd32289216b90800000000000000
+      internalID: -7250468286165741788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DogDirections_53
+      rect:
+        serializedVersion: 2
+        x: 1715
+        y: 68
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9405563739d6c8e20800000000000000
+      internalID: 3354176302547816521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DogDirections_54
+      rect:
+        serializedVersion: 2
+        x: 1736
+        y: 30
+        width: 25
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0a2671f916c0e4c0800000000000000
+      internalID: -4260187432764954098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      DogDirections_0: 5699372268091512183
+      DogDirections_1: 958067812540599541
+      DogDirections_10: -2552967430590256246
+      DogDirections_11: 6513005863831379404
+      DogDirections_12: 4878195497834880280
+      DogDirections_13: 4913593422904028077
+      DogDirections_14: 7727097723147863187
+      DogDirections_15: 2905956937547318436
+      DogDirections_16: 2157193800195362641
+      DogDirections_17: -9142723220632765711
+      DogDirections_18: 5089093881081460520
+      DogDirections_19: -8380565480172588903
+      DogDirections_2: -7896031985317240084
+      DogDirections_20: 8251752410489074454
+      DogDirections_21: -1130231528522029621
+      DogDirections_22: -8254455749775605555
+      DogDirections_23: -8726970860863028550
+      DogDirections_24: -7448946606307342324
+      DogDirections_25: -1284548595919399640
+      DogDirections_26: -8353998279141676011
+      DogDirections_27: 4796034987771607168
+      DogDirections_28: 3610162370586296137
+      DogDirections_29: -1539921877125237576
+      DogDirections_3: -8843113254653802125
+      DogDirections_30: -7637041407163836430
+      DogDirections_31: 5106998674262714146
+      DogDirections_32: -2927848003930762241
+      DogDirections_33: -899793923112079729
+      DogDirections_34: 5054870483203266741
+      DogDirections_35: 5751998170877188913
+      DogDirections_36: -2215694191869367451
+      DogDirections_37: -3299386841449262158
+      DogDirections_38: 8814337548182009721
+      DogDirections_39: -3827994537268690488
+      DogDirections_4: 4658845836213854892
+      DogDirections_40: 1554157430116145762
+      DogDirections_41: 6211110972301284184
+      DogDirections_42: 4873000023740788924
+      DogDirections_43: -5453820657746873617
+      DogDirections_44: -4555560510993753738
+      DogDirections_45: -3353690775611062684
+      DogDirections_46: 551097933354257353
+      DogDirections_47: -8960139515877744122
+      DogDirections_48: -6242070568275353639
+      DogDirections_49: -1115192182517338729
+      DogDirections_5: 2604695672750587302
+      DogDirections_50: 4274128804444757985
+      DogDirections_51: 4504807643077869069
+      DogDirections_52: -7250468286165741788
+      DogDirections_53: 3354176302547816521
+      DogDirections_54: -4260187432764954098
+      DogDirections_6: 2705876712863403656
+      DogDirections_7: 665782462641914587
+      DogDirections_8: -5026924614793403807
+      DogDirections_9: -7503106518294677771
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

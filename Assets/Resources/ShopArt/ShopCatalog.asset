@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4f44108d6a952874e9d156d138a892a7, type: 3}
+  m_Name: ShopCatalog
+  m_EditorClassIdentifier: Assembly-CSharp::GoHomeShopCatalog
+  goldPacks:
+  - amount: 1000
+    price: "49.000 \u0111"
+    artworkIndex: 0
+    customArtwork: {fileID: 0}
+  - amount: 5000
+    price: "199.000 \u0111"
+    artworkIndex: 1
+    customArtwork: {fileID: 0}
+  - amount: 10000
+    price: "379.000 \u0111"
+    artworkIndex: 2
+    customArtwork: {fileID: 0}
+  - amount: 25000
+    price: "749.000 \u0111"
+    artworkIndex: 3
+    customArtwork: {fileID: 0}
+  - amount: 50000
+    price: "1.379.000 \u0111"
+    artworkIndex: 4
+    customArtwork: {fileID: 0}
+  - amount: 100000
+    price: "2.499.000 \u0111"
+    artworkIndex: 5
+    customArtwork: {fileID: 0}

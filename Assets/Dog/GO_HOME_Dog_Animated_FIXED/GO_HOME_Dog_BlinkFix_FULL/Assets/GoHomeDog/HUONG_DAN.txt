@@ -1,0 +1,20 @@
+GO HOME - SỬA MẶT NHÁY KHI CHỚP MẮT
+Đầu không đổi ảnh khi chớp nữa. Chỉ hai mảng mí mắt được bật/tắt.
+Mũi, miệng, tai, viền mặt và phần thân giữ nguyên ảnh mắt mở.
+Mảng mí có viền alpha mềm để giảm lộ mép khi chồng lên lông.
+Đầu vẫn nằm trước thân và không có phần cổ thừa dưới cằm.
+
+CÀI ĐÈ
+1. Tắt Play Mode.
+2. Giải nén ZIP ra ngoài dự án.
+3. Chép GoHomeDog và GoHomeDog.meta bên trong Assets của bản giải nén
+   đè vào đúng chỗ GoHomeDog cũ trong dự án, không tạo bản trùng ở vị trí khác.
+4. Quay lại Unity chờ biên dịch xong rồi bấm Play.
+DogArtwork đã có Dog Idle And Blink thì không cần thêm lại.
+Giữ Read/Write Enabled cho DogClosed (đã bật trong file .meta của gói).
+
+Nếu chỉ cần sửa code, có thể chép riêng GoHomeDogIdle.cs vào đúng file cũ,
+không thay file .meta. Script tạo hai mảng mắt trong bộ nhớ một lần khi khởi tạo.
+Head Vertical Offset vẫn chỉnh được độ cao đầu. Các thông số chớp giữ nguyên.
+Đã kiểm tra ZIP, tài nguyên, ID prefab và phạm vi hai mảng mắt.
+Chưa chạy Play Mode trực tiếp trong Unity. Mảng mí lấy từ ảnh AI có thể lệch nhẹ sắc lông.
